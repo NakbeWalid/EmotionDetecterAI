@@ -25,14 +25,22 @@ Here is a description of the key files in this repository:
 
 .
 ├── 📄 .gitignore           # File to ignore datasets and models
+
 ├── 🐍 evaluate.py         # Script to evaluate model performance
+
 ├── 📓 moodcam.ipynb       # Exploratory or test notebook
+
 ├── 🐍 moodcam_app.py      # Main application that launches the webcam
+
 ├── 📓 moodcam_training.ipynb # Main notebook for model training
+
 ├── 📄 requirements.txt     # Python dependency list (formerly 'requirements')
+
 ├── 🐍 train_mobilenet.py  # Training script (alternative to the notebook)
+
 │
 ├── 📁 dataset/             # (Ignored by Git) Contains training/validation images
+
 └── 📁 outputs/             # (Ignored by Git) Contains saved models (.h5, .pb)
 
 
